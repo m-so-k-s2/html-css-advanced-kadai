@@ -1,0 +1,174 @@
+/* PC用スタイル */
+body {
+  max-width: 1080px;
+  margin: 0 auto 0 auto;
+  font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 20px 0;
+}
+
+#logo img {
+  height: 50px;
+
+}
+
+/* PC用ナビゲーションスタイル */
+#nav-pc {
+  display: block;
+}
+
+#nav-pc a {
+  text-decoration: none;
+  color: #0d0d0d;
+  margin-left: 20px;
+}
+
+/* 
+   PC表示では、スマートフォン用のハンバーガーメニュー画像と
+   スマホ用ナビゲーションを確実に非表示
+*/
+#menu-sp {
+  display: none;
+}
+
+#nav-sp {
+  display: none;
+}
+
+/* メインビジュアル全体の囲みエリア */
+#main-visual {
+  width: 100%;
+}
+
+/* 「Organic Cafe」と「自家焙煎コーヒーが買えるお店」を囲むエリア */
+#main-message {
+  padding: 30px 0 30px 0;
+  background-color: #ffffff; /* 背景を白にして画像より上の余白を作る */
+}
+
+/* メインタイトル */
+#main-message h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 24px;
+  color: #0d0d0d;
+  margin: 0;
+}
+
+/* サブタイトル */
+#main-message p {
+  font-size: 16px;
+  color: #0d0d0d;
+  margin: 10px 0 0 0;
+}
+
+/* メイン画像 */
+#main-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* SP用スタイル（画面幅：767px以下）*/
+@media screen and (max-width: 767px) {
+  body {
+    min-width: 375px;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* header要素の左右の余白をなくす */
+  header {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* PCのナビゲーションを非表示に */
+  #nav-pc {
+    display: none;
+  }
+
+  /* ハンバーガーメニュー */
+  #menu-sp {
+    float: right;
+    padding: 0;
+  }
+
+  /* スマホ表示ではハンバーガーメニュー画像を表示する */
+  #menu-sp {
+    display: block;
+    float: right;
+    padding: 0;
+  }
+
+  /* スマホ用ナビゲーション */
+  #nav-sp {
+    background-color: #ce933e;
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    display: none;
+    z-index: 100;
+  }
+
+  #nav-sp ul {
+    padding-left: 0;
+  }
+
+  #nav-sp li {
+    list-style: none;
+  }
+
+  /* xボタン */
+  #close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+
+  /* ナビゲーションメニュー用ロゴ */
+  #logo-sp {
+    margin: 80px 0px 30px 20px;
+  }
+
+  #nav-sp a {
+    display: block;
+  }
+
+  #nav-sp a:link {
+    color: #ffffff;
+  }
+
+  #nav-sp a:visited {
+    color: #ffffff;
+  }
+
+  #nav-sp a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  #nav-sp a:active {
+    color: #ffffff;
+  }
+
+  #nav-sp .menu {
+    text-decoration: none;
+    display: block;
+    margin: 0 20px;
+    height: 44px;
+    font-size: 16px;
+    background-image: url("images/arrow.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+  }
+}
